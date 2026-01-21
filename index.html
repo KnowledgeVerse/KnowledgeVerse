@@ -1,0 +1,1021 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Knowledge Verse - Unlock the Universe</title>
+    <meta
+      name="description"
+      content="One platform for learning, innovation, AI tools, and digital solutions."
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/lucide.min.css"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loading-screen">
+      <div class="loading-logo">
+        <svg class="animated-logo" viewBox="0 0 200 200">
+          <circle
+            cx="100"
+            cy="100"
+            r="90"
+            fill="none"
+            stroke="var(--primary)"
+            stroke-width="3"
+            class="logo-circle"
+          />
+          <path
+            d="M100 10 L100 190 M10 100 L190 100"
+            stroke="var(--accent)"
+            stroke-width="3"
+            class="logo-cross"
+          />
+          <circle
+            cx="100"
+            cy="100"
+            r="15"
+            fill="var(--accent)"
+            class="logo-center"
+          />
+          <circle
+            cx="100"
+            cy="100"
+            r="50"
+            fill="none"
+            stroke="var(--primary-light)"
+            stroke-width="2"
+            class="logo-orbit"
+          />
+        </svg>
+      </div>
+      <p class="loading-text">Loading Knowledge Verse...</p>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <svg class="logo-icon" viewBox="0 0 40 40">
+            <circle
+              cx="20"
+              cy="20"
+              r="18"
+              fill="none"
+              stroke="var(--primary)"
+              stroke-width="2"
+            />
+            <path
+              d="M20 2 L20 38 M2 20 L38 20"
+              stroke="var(--accent)"
+              stroke-width="1.5"
+            />
+            <circle cx="20" cy="20" r="3" fill="var(--accent)" />
+          </svg>
+          <span class="logo-text">Knowledge Verse</span>
+        </div>
+
+        <div class="nav-menu" id="nav-menu">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#education" class="nav-link">Education</a>
+          <a href="#ai-assistant" class="nav-link">AI Assistant</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#github" class="nav-link">GitHub</a>
+          <a href="#departments" class="nav-link">Departments</a>
+          <a href="#future-app" class="nav-link">Future App</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+
+        <div class="nav-toggle" id="nav-toggle">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-logo">
+            <svg class="animated-logo" viewBox="0 0 200 200">
+              <circle
+                cx="100"
+                cy="100"
+                r="90"
+                fill="none"
+                stroke="var(--primary)"
+                stroke-width="3"
+                class="logo-circle"
+              />
+              <path
+                d="M100 10 L100 190 M10 100 L190 100"
+                stroke="var(--accent)"
+                stroke-width="3"
+                class="logo-cross"
+              />
+              <circle
+                cx="100"
+                cy="100"
+                r="15"
+                fill="var(--accent)"
+                class="logo-center"
+              />
+              <circle
+                cx="100"
+                cy="100"
+                r="50"
+                fill="none"
+                stroke="var(--primary-light)"
+                stroke-width="2"
+                class="logo-orbit"
+              />
+            </svg>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="gradient-text">Knowledge Verse</span>
+          </h1>
+          <p class="hero-tagline">Unlock the Universe</p>
+          <p class="hero-description">
+            One platform for learning, innovation, AI tools, and digital
+            solutions.
+          </p>
+
+          <div class="hero-cards">
+            <div class="quick-card" data-section="education">
+              <i data-lucide="graduation-cap"></i>
+              <span>Education</span>
+            </div>
+            <div class="quick-card" data-section="ai-assistant">
+              <i data-lucide="bot"></i>
+              <span>AI Assistant</span>
+            </div>
+            <div class="quick-card" data-section="projects">
+              <i data-lucide="code"></i>
+              <span>Projects</span>
+            </div>
+            <div class="quick-card" data-section="github">
+              <i data-lucide="github"></i>
+              <span>GitHub</span>
+            </div>
+            <div class="quick-card" data-section="departments">
+              <i data-lucide="building"></i>
+              <span>Departments</span>
+            </div>
+            <div class="quick-card" data-section="future-app">
+              <i data-lucide="smartphone"></i>
+              <span>Future App</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <h2 class="section-title">About Knowledge Verse</h2>
+
+        <div class="about-content">
+          <div class="founder-vision">
+            <h3>Founder's Vision</h3>
+            <p>
+              Knowledge Verse was born from a simple yet powerful idea: to
+              create a unified platform that bridges the gap between education,
+              technology, and innovation. In a world where information is
+              scattered across countless platforms, we envisioned a single
+              universe where learners, creators, and innovators could converge.
+            </p>
+          </div>
+
+          <div class="why-exists">
+            <h3>Why Knowledge Verse Exists</h3>
+            <div class="reasons-grid">
+              <div class="reason-card">
+                <i data-lucide="users"></i>
+                <h4>For Students</h4>
+                <p>
+                  Comprehensive learning resources and AI-powered assistance
+                </p>
+              </div>
+              <div class="reason-card">
+                <i data-lucide="briefcase"></i>
+                <h4>For Professionals</h4>
+                <p>Cutting-edge projects and government solutions</p>
+              </div>
+              <div class="reason-card">
+                <i data-lucide="lightbulb"></i>
+                <h4>For Innovators</h4>
+                <p>Platform to showcase and collaborate on digital solutions</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline">
+            <h3>Journey Timeline</h3>
+            <div class="timeline-container">
+              <div class="timeline-item">
+                <div class="timeline-date">2020</div>
+                <div class="timeline-content">
+                  <h4>Foundation</h4>
+                  <p>Started building educational websites and tools</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">2022</div>
+                <div class="timeline-content">
+                  <h4>AI Integration</h4>
+                  <p>Developed AI-powered learning assistants</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">2024</div>
+                <div class="timeline-content">
+                  <h4>Government Projects</h4>
+                  <p>Launched official department portals</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">2025</div>
+                <div class="timeline-content">
+                  <h4>Knowledge Verse</h4>
+                  <p>Unifying all domains under one platform</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education-section">
+      <div class="container">
+        <h2 class="section-title">Education & Study Hub</h2>
+
+        <div class="education-dashboard">
+          <div class="dashboard-header">
+            <div class="filters">
+              <select id="subject-filter" class="filter-select">
+                <option value="all">All Subjects</option>
+                <option value="mathematics">Mathematics</option>
+                <option value="science">Science</option>
+                <option value="programming">Programming</option>
+                <option value="languages">Languages</option>
+              </select>
+
+              <select id="level-filter" class="filter-select">
+                <option value="all">All Levels</option>
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+              </select>
+            </div>
+
+            <div class="search-box">
+              <i data-lucide="search"></i>
+              <input type="text" placeholder="Search study materials..." />
+            </div>
+          </div>
+
+          <div class="resources-grid">
+            <div
+              class="resource-card"
+              data-subject="mathematics"
+              data-level="intermediate"
+            >
+              <div class="card-icon">
+                <i data-lucide="calculator"></i>
+              </div>
+              <h3>Mathematics Notes</h3>
+              <p>
+                Comprehensive notes covering algebra, calculus, and statistics
+              </p>
+              <div class="card-meta">
+                <span class="level">Intermediate</span>
+                <span class="type">Notes</span>
+              </div>
+              <button class="access-btn">Access Material</button>
+            </div>
+
+            <div
+              class="resource-card"
+              data-subject="science"
+              data-level="beginner"
+            >
+              <div class="card-icon">
+                <i data-lucide="microscope"></i>
+              </div>
+              <h3>Science Tutorials</h3>
+              <p>Interactive tutorials for physics, chemistry, and biology</p>
+              <div class="card-meta">
+                <span class="level">Beginner</span>
+                <span class="type">Tutorials</span>
+              </div>
+              <button class="access-btn">Access Material</button>
+            </div>
+
+            <div
+              class="resource-card"
+              data-subject="programming"
+              data-level="advanced"
+            >
+              <div class="card-icon">
+                <i data-lucide="code"></i>
+              </div>
+              <h3>Programming Videos</h3>
+              <p>Advanced programming concepts and best practices</p>
+              <div class="card-meta">
+                <span class="level">Advanced</span>
+                <span class="type">Videos</span>
+              </div>
+              <button class="access-btn">Access Material</button>
+            </div>
+
+            <div
+              class="resource-card"
+              data-subject="languages"
+              data-level="intermediate"
+            >
+              <div class="card-icon">
+                <i data-lucide="book-open"></i>
+              </div>
+              <h3>Language Study</h3>
+              <p>Comprehensive language learning materials and exercises</p>
+              <div class="card-meta">
+                <span class="level">Intermediate</span>
+                <span class="type">Study</span>
+              </div>
+              <button class="access-btn">Access Material</button>
+            </div>
+          </div>
+
+          <div class="exam-prep-section">
+            <h3>Competitive Exam Preparation</h3>
+            <div class="exam-cards">
+              <div class="exam-card">
+                <h4>Engineering Entrance</h4>
+                <p>Comprehensive preparation materials</p>
+                <div class="progress-bar">
+                  <div class="progress" style="width: 75%"></div>
+                </div>
+              </div>
+              <div class="exam-card">
+                <h4>Medical Entrance</h4>
+                <p>Specialized study resources</p>
+                <div class="progress-bar">
+                  <div class="progress" style="width: 60%"></div>
+                </div>
+              </div>
+              <div class="exam-card">
+                <h4>Civil Services</h4>
+                <p>Complete preparation suite</p>
+                <div class="progress-bar">
+                  <div class="progress" style="width: 45%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI Assistant Section -->
+    <section id="ai-assistant" class="section ai-assistant-section">
+      <div class="container">
+        <h2 class="section-title">KV Assistant</h2>
+        <p class="section-subtitle">Your Jarvis-like AI companion</p>
+
+        <div class="ai-interface">
+          <div class="chat-container">
+            <div class="chat-messages" id="chat-messages">
+              <div class="message ai-message">
+                <div class="message-avatar">
+                  <i data-lucide="bot"></i>
+                </div>
+                <div class="message-content">
+                  <p>Hello! I'm KV Assistant. How can I help you today?</p>
+                  <div class="typing-indicator">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="chat-input-container">
+              <div class="chat-input-wrapper">
+                <input
+                  type="text"
+                  id="chat-input"
+                  placeholder="Type your message or command..."
+                />
+                <button id="voice-btn" class="voice-btn">
+                  <i data-lucide="mic"></i>
+                </button>
+                <button id="send-btn" class="send-btn">
+                  <i data-lucide="send"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="ai-capabilities">
+            <h3>What KV Assistant Can Do</h3>
+            <div class="capabilities-grid">
+              <div class="capability">
+                <i data-lucide="help-circle"></i>
+                <h4>Answer Questions</h4>
+                <p>Get instant answers to your study questions</p>
+              </div>
+              <div class="capability">
+                <i data-lucide="lightbulb"></i>
+                <h4>Explain Concepts</h4>
+                <p>Complex topics explained simply</p>
+              </div>
+              <div class="capability">
+                <i data-lucide="code"></i>
+                <h4>Build Websites</h4>
+                <p>Help with web development projects</p>
+              </div>
+              <div class="capability">
+                <i data-lucide="file-text"></i>
+                <h4>Summarize Notes</h4>
+                <p>Condense lengthy materials</p>
+              </div>
+            </div>
+
+            <div class="command-examples">
+              <h4>Try These Commands</h4>
+              <div class="commands">
+                <button class="command-btn" data-command="KV, show my projects">
+                  "KV, show my projects"
+                </button>
+                <button class="command-btn" data-command="KV, open GitHub">
+                  "KV, open GitHub"
+                </button>
+                <button
+                  class="command-btn"
+                  data-command="KV, help me study science"
+                >
+                  "KV, help me study science"
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <h2 class="section-title">Projects & Websites Showcase</h2>
+
+        <div class="projects-filter">
+          <button class="filter-btn active" data-filter="all">
+            All Projects
+          </button>
+          <button class="filter-btn" data-filter="government">
+            Government
+          </button>
+          <button class="filter-btn" data-filter="education">Education</button>
+          <button class="filter-btn" data-filter="personal">Personal</button>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card" data-category="government">
+            <div class="project-image">
+              <div class="project-preview">
+                <i data-lucide="building"></i>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Department Portal</h3>
+              <p>
+                Official government department website with citizen services
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">PostgreSQL</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link live-demo">
+                  <i data-lucide="external-link"></i>
+                  Live Demo
+                </a>
+                <a href="#" class="project-link github">
+                  <i data-lucide="github"></i>
+                  Code
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="education">
+            <div class="project-image">
+              <div class="project-preview">
+                <i data-lucide="graduation-cap"></i>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Study Portal</h3>
+              <p>Comprehensive learning management system for students</p>
+              <div class="project-tech">
+                <span class="tech-tag">Vue.js</span>
+                <span class="tech-tag">Django</span>
+                <span class="tech-tag">Redis</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link live-demo">
+                  <i data-lucide="external-link"></i>
+                  Live Demo
+                </a>
+                <a href="#" class="project-link github">
+                  <i data-lucide="github"></i>
+                  Code
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="personal">
+            <div class="project-image">
+              <div class="project-preview">
+                <i data-lucide="tool"></i>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>AI Tool Suite</h3>
+              <p>Collection of AI-powered productivity tools</p>
+              <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">TensorFlow</span>
+                <span class="tech-tag">FastAPI</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link live-demo">
+                  <i data-lucide="external-link"></i>
+                  Live Demo
+                </a>
+                <a href="#" class="project-link github">
+                  <i data-lucide="github"></i>
+                  Code
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="government">
+            <div class="project-image">
+              <div class="project-preview">
+                <i data-lucide="file-text"></i>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>E-Governance Dashboard</h3>
+              <p>Digital governance platform for citizen engagement</p>
+              <div class="project-tech">
+                <span class="tech-tag">Angular</span>
+                <span class="tech-tag">Spring Boot</span>
+                <span class="tech-tag">MongoDB</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link live-demo">
+                  <i data-lucide="external-link"></i>
+                  Live Demo
+                </a>
+                <a href="#" class="project-link github">
+                  <i data-lucide="github"></i>
+                  Code
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GitHub Section -->
+    <section id="github" class="section github-section">
+      <div class="container">
+        <h2 class="section-title">GitHub Integration</h2>
+
+        <div class="github-content">
+          <div class="github-header">
+            <div class="github-stats">
+              <div class="stat">
+                <i data-lucide="github"></i>
+                <span class="stat-number" id="repo-count">42</span>
+                <span class="stat-label">Repositories</span>
+              </div>
+              <div class="stat">
+                <i data-lucide="star"></i>
+                <span class="stat-number" id="star-count">156</span>
+                <span class="stat-label">Stars</span>
+              </div>
+              <div class="stat">
+                <i data-lucide="git-branch"></i>
+                <span class="stat-number" id="fork-count">89</span>
+                <span class="stat-label">Forks</span>
+              </div>
+            </div>
+
+            <a
+              href="https://github.com/yourusername"
+              target="_blank"
+              class="github-cta"
+            >
+              <i data-lucide="github"></i>
+              View All Projects on GitHub
+            </a>
+          </div>
+
+          <div class="repositories-grid" id="repositories">
+            <!-- Repositories will be loaded dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section id="departments" class="section departments-section">
+      <div class="container">
+        <h2 class="section-title">Department & Official Work</h2>
+
+        <div class="departments-content">
+          <div class="department-intro">
+            <h3>Professional Government Solutions</h3>
+            <p>
+              Delivering secure, scalable, and user-friendly digital solutions
+              for government departments and official organizations. Our
+              platforms ensure transparency, efficiency, and citizen engagement.
+            </p>
+          </div>
+
+          <div class="departments-grid">
+            <div class="department-card">
+              <div class="dept-icon">
+                <i data-lucide="building-2"></i>
+              </div>
+              <h3>Education Department</h3>
+              <p>Complete digital transformation of educational services</p>
+              <div class="dept-features">
+                <span class="feature">Student Portal</span>
+                <span class="feature">Teacher Dashboard</span>
+                <span class="feature">Exam Management</span>
+              </div>
+              <a href="#" class="dept-link">Visit Portal →</a>
+            </div>
+
+            <div class="department-card">
+              <div class="dept-icon">
+                <i data-lucide="shield"></i>
+              </div>
+              <h3>Administrative Services</h3>
+              <p>Streamlined citizen services and administrative processes</p>
+              <div class="dept-features">
+                <span class="feature">Service Requests</span>
+                <span class="feature">Document Management</span>
+                <span class="feature">Status Tracking</span>
+              </div>
+              <a href="#" class="dept-link">Visit Portal →</a>
+            </div>
+
+            <div class="department-card">
+              <div class="dept-icon">
+                <i data-lucide="trending-up"></i>
+              </div>
+              <h3>Development Board</h3>
+              <p>Project monitoring and development tracking system</p>
+              <div class="dept-features">
+                <span class="feature">Project Tracking</span>
+                <span class="feature">Progress Reports</span>
+                <span class="feature">Analytics Dashboard</span>
+              </div>
+              <a href="#" class="dept-link">Visit Portal →</a>
+            </div>
+          </div>
+
+          <div class="trust-indicators">
+            <div class="trust-item">
+              <i data-lucide="check-circle"></i>
+              <span>Government Certified</span>
+            </div>
+            <div class="trust-item">
+              <i data-lucide="lock"></i>
+              <span>Secure & Compliant</span>
+            </div>
+            <div class="trust-item">
+              <i data-lucide="users"></i>
+              <span>1M+ Citizens Served</span>
+            </div>
+            <div class="trust-item">
+              <i data-lucide="award"></i>
+              <span>Digital India Award</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Future App Section -->
+    <section id="future-app" class="section future-app-section">
+      <div class="container">
+        <h2 class="section-title">Knowledge Verse App</h2>
+        <p class="section-subtitle">Coming Soon</p>
+
+        <div class="app-showcase">
+          <div class="app-content">
+            <div class="app-info">
+              <h3>Knowledge Verse Mobile App</h3>
+              <p>
+                Take the universe of knowledge with you everywhere. The
+                Knowledge Verse app brings all our platforms, AI assistant, and
+                learning resources to your fingertips.
+              </p>
+
+              <div class="app-features">
+                <div class="feature">
+                  <i data-lucide="smartphone"></i>
+                  <div>
+                    <h4>Mobile-First Design</h4>
+                    <p>Optimized for seamless mobile experience</p>
+                  </div>
+                </div>
+                <div class="feature">
+                  <i data-lucide="bot"></i>
+                  <div>
+                    <h4>AI Assistant</h4>
+                    <p>KV Assistant in your pocket</p>
+                  </div>
+                </div>
+                <div class="feature">
+                  <i data-lucide="download"></i>
+                  <div>
+                    <h4>Offline Access</h4>
+                    <p>Download materials for offline study</p>
+                  </div>
+                </div>
+                <div class="feature">
+                  <i data-lucide="bell"></i>
+                  <div>
+                    <h4>Smart Notifications</h4>
+                    <p>Personalized learning reminders</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="app-cta">
+                <div class="waitlist-form">
+                  <input
+                    type="email"
+                    placeholder="Enter your email"
+                    id="waitlist-email"
+                  />
+                  <button id="join-waitlist">Join Waitlist</button>
+                </div>
+                <p class="waitlist-text">Get notified when the app launches</p>
+              </div>
+            </div>
+
+            <div class="app-mockup">
+              <div class="phone-frame">
+                <div class="app-screen">
+                  <div class="app-header">
+                    <span class="app-time">9:41</span>
+                    <div class="app-status">
+                      <i data-lucide="signal"></i>
+                      <i data-lucide="wifi"></i>
+                      <i data-lucide="battery"></i>
+                    </div>
+                  </div>
+                  <div class="app-content-mockup">
+                    <div class="app-logo">
+                      <svg viewBox="0 0 60 60">
+                        <circle
+                          cx="30"
+                          cy="30"
+                          r="25"
+                          fill="none"
+                          stroke="var(--accent)"
+                          stroke-width="2"
+                        />
+                        <path
+                          d="M30 5 L30 55 M5 30 L55 30"
+                          stroke="var(--primary)"
+                          stroke-width="2"
+                        />
+                        <circle cx="30" cy="30" r="5" fill="var(--primary)" />
+                      </svg>
+                    </div>
+                    <h4>Knowledge Verse</h4>
+                    <div class="app-nav-mockup">
+                      <div class="nav-item active">Home</div>
+                      <div class="nav-item">Learn</div>
+                      <div class="nav-item">AI</div>
+                      <div class="nav-item">Profile</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h2 class="section-title">Contact & Connect</h2>
+
+        <div class="contact-content">
+          <div class="contact-form-container">
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your Name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Your Email"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <select id="subject" name="subject" required>
+                  <option value="">Select Subject</option>
+                  <option value="education">Education</option>
+                  <option value="ai">AI Assistant</option>
+                  <option value="projects">Projects</option>
+                  <option value="collaboration">Collaboration</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Your Message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="submit-btn">
+                <span>Send Message</span>
+                <i data-lucide="send"></i>
+              </button>
+            </form>
+          </div>
+
+          <div class="contact-info">
+            <div class="info-item">
+              <i data-lucide="mail"></i>
+              <div>
+                <h4>Email</h4>
+                <p>hello@knowledgeverse.com</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <i data-lucide="phone"></i>
+              <div>
+                <h4>Phone</h4>
+                <p>+91 98765 43210</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <i data-lucide="map-pin"></i>
+              <div>
+                <h4>Location</h4>
+                <p>India</p>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="#" class="social-link">
+                <i data-lucide="twitter"></i>
+              </a>
+              <a href="#" class="social-link">
+                <i data-lucide="linkedin"></i>
+              </a>
+              <a href="#" class="social-link">
+                <i data-lucide="github"></i>
+              </a>
+              <a href="#" class="social-link">
+                <i data-lucide="instagram"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <svg viewBox="0 0 40 40">
+                <circle
+                  cx="20"
+                  cy="20"
+                  r="18"
+                  fill="none"
+                  stroke="var(--primary)"
+                  stroke-width="2"
+                />
+                <path
+                  d="M20 2 L20 38 M2 20 L38 20"
+                  stroke="var(--accent)"
+                  stroke-width="1.5"
+                />
+                <circle cx="20" cy="20" r="3" fill="var(--accent)" />
+              </svg>
+              <span>Knowledge Verse</span>
+            </div>
+            <p>Unlock the Universe</p>
+          </div>
+
+          <div class="footer-links">
+            <div class="link-group">
+              <h4>Platform</h4>
+              <a href="#education">Education</a>
+              <a href="#ai-assistant">AI Assistant</a>
+              <a href="#projects">Projects</a>
+            </div>
+            <div class="link-group">
+              <h4>Resources</h4>
+              <a href="#github">GitHub</a>
+              <a href="#departments">Departments</a>
+              <a href="#future-app">Mobile App</a>
+            </div>
+            <div class="link-group">
+              <h4>Connect</h4>
+              <a href="#contact">Contact</a>
+              <a href="#">Support</a>
+              <a href="#">Community</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Knowledge Verse. All rights reserved.</p>
+          <div class="footer-bottom-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Policy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- AI Assistant Floating Button -->
+    <div class="ai-float-btn" id="ai-float-btn">
+      <i data-lucide="bot"></i>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/ai-assistant.js"></script>
+    <script src="js/github-integration.js"></script>
+  </body>
+</html>

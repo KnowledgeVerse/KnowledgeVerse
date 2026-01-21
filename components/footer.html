@@ -1,0 +1,158 @@
+<!-- Footer Component -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <svg viewBox="0 0 40 40">
+            <circle
+              cx="20"
+              cy="20"
+              r="18"
+              fill="none"
+              stroke="var(--primary)"
+              stroke-width="2"
+            />
+            <path
+              d="M20 2 L20 38 M2 20 L38 20"
+              stroke="var(--accent)"
+              stroke-width="1.5"
+            />
+            <circle cx="20" cy="20" r="3" fill="var(--accent)" />
+          </svg>
+          <span>Knowledge Verse</span>
+        </div>
+        <p>Unlock the Universe</p>
+        <p class="footer-description">
+          One platform for learning, innovation, AI tools, and digital
+          solutions.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <div class="link-group">
+          <h4>Platform</h4>
+          <a href="#education">Education</a>
+          <a href="#ai-assistant">AI Assistant</a>
+          <a href="#projects">Projects</a>
+          <a href="#github">GitHub</a>
+        </div>
+        <div class="link-group">
+          <h4>Resources</h4>
+          <a href="#departments">Departments</a>
+          <a href="#future-app">Mobile App</a>
+          <a href="#contact">Contact</a>
+          <a href="#">Support</a>
+        </div>
+        <div class="link-group">
+          <h4>Connect</h4>
+          <a href="#">Community</a>
+          <a href="#">Blog</a>
+          <a href="#">Newsletter</a>
+          <a href="#">Careers</a>
+        </div>
+        <div class="link-group">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+          <a href="#">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-bottom-content">
+        <p>&copy; 2025 Knowledge Verse. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+
+      <div class="social-links">
+        <a href="#" class="social-link" aria-label="Twitter">
+          <i data-lucide="twitter"></i>
+        </a>
+        <a href="#" class="social-link" aria-label="LinkedIn">
+          <i data-lucide="linkedin"></i>
+        </a>
+        <a href="#" class="social-link" aria-label="GitHub">
+          <i data-lucide="github"></i>
+        </a>
+        <a href="#" class="social-link" aria-label="Instagram">
+          <i data-lucide="instagram"></i>
+        </a>
+        <a href="#" class="social-link" aria-label="YouTube">
+          <i data-lucide="youtube"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- AI Assistant Floating Button Component -->
+<div class="ai-float-btn" id="ai-float-btn" aria-label="Open AI Assistant">
+  <i data-lucide="bot"></i>
+</div>
+
+<!-- Chat Container Component -->
+<div class="chat-container" id="chat-container">
+  <div class="chat-header">
+    <div class="chat-title">
+      <i data-lucide="bot"></i>
+      <span>KV Assistant</span>
+    </div>
+    <button class="chat-close" id="chat-close">
+      <i data-lucide="x"></i>
+    </button>
+  </div>
+
+  <div class="chat-messages" id="chat-messages">
+    <div class="message ai-message">
+      <div class="message-avatar">
+        <i data-lucide="bot"></i>
+      </div>
+      <div class="message-content">
+        <p>Hello! I'm KV Assistant. How can I help you today?</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="chat-input-container">
+    <div class="chat-input-wrapper">
+      <input
+        type="text"
+        id="chat-input"
+        placeholder="Type your message or command..."
+      />
+      <button id="voice-btn" class="voice-btn" aria-label="Voice input">
+        <i data-lucide="mic"></i>
+      </button>
+      <button id="send-btn" class="send-btn" aria-label="Send message">
+        <i data-lucide="send"></i>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Back to Top Button -->
+<button class="back-to-top" id="back-to-top" aria-label="Back to top">
+  <i data-lucide="arrow-up"></i>
+</button>
+
+<!-- Cookie Consent Component -->
+<div class="cookie-consent" id="cookie-consent">
+  <div class="cookie-content">
+    <p>
+      We use cookies to enhance your experience on Knowledge Verse. By
+      continuing to browse, you agree to our use of cookies.
+    </p>
+    <div class="cookie-actions">
+      <button class="cookie-btn cookie-accept">Accept</button>
+      <button class="cookie-btn cookie-decline">Decline</button>
+      <a href="#" class="cookie-link">Learn More</a>
+    </div>
+  </div>
+</div>

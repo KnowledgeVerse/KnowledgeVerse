@@ -1,0 +1,169 @@
+<!-- Navigation Header Component -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <svg class="logo-icon" viewBox="0 0 40 40">
+        <circle
+          cx="20"
+          cy="20"
+          r="18"
+          fill="none"
+          stroke="var(--primary)"
+          stroke-width="2"
+        />
+        <path
+          d="M20 2 L20 38 M2 20 L38 20"
+          stroke="var(--accent)"
+          stroke-width="1.5"
+        />
+        <circle cx="20" cy="20" r="3" fill="var(--accent)" />
+      </svg>
+      <span class="logo-text">Knowledge Verse</span>
+    </div>
+
+    <div class="nav-menu" id="nav-menu">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#ai-assistant" class="nav-link">AI Assistant</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#github" class="nav-link">GitHub</a>
+      <a href="#departments" class="nav-link">Departments</a>
+      <a href="#future-app" class="nav-link">Future App</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="theme-toggle">
+        <i data-lucide="sun"></i>
+      </button>
+      <div class="nav-toggle" id="nav-toggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Loading Screen Component -->
+<div class="loading-screen" id="loading-screen">
+  <div class="loading-logo">
+    <svg class="animated-logo" viewBox="0 0 200 200">
+      <circle
+        cx="100"
+        cy="100"
+        r="90"
+        fill="none"
+        stroke="var(--primary)"
+        stroke-width="3"
+        class="logo-circle"
+      />
+      <path
+        d="M100 10 L100 190 M10 100 L190 100"
+        stroke="var(--accent)"
+        stroke-width="3"
+        class="logo-cross"
+      />
+      <circle
+        cx="100"
+        cy="100"
+        r="15"
+        fill="var(--accent)"
+        class="logo-center"
+      />
+      <circle
+        cx="100"
+        cy="100"
+        r="50"
+        fill="none"
+        stroke="var(--primary-light)"
+        stroke-width="2"
+        class="logo-orbit"
+      />
+    </svg>
+  </div>
+  <p class="loading-text">Loading Knowledge Verse...</p>
+</div>
+
+<!-- Hero Section Component -->
+<section id="home" class="hero">
+  <div class="hero-container">
+    <div class="hero-content">
+      <div class="hero-logo">
+        <svg class="animated-logo" viewBox="0 0 200 200">
+          <circle
+            cx="100"
+            cy="100"
+            r="90"
+            fill="none"
+            stroke="var(--primary)"
+            stroke-width="3"
+            class="logo-circle"
+          />
+          <path
+            d="M100 10 L100 190 M10 100 L190 100"
+            stroke="var(--accent)"
+            stroke-width="3"
+            class="logo-cross"
+          />
+          <circle
+            cx="100"
+            cy="100"
+            r="15"
+            fill="var(--accent)"
+            class="logo-center"
+          />
+          <circle
+            cx="100"
+            cy="100"
+            r="50"
+            fill="none"
+            stroke="var(--primary-light)"
+            stroke-width="2"
+            class="logo-orbit"
+          />
+        </svg>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="gradient-text">Knowledge Verse</span>
+      </h1>
+      <p class="hero-tagline">Unlock the Universe</p>
+      <p class="hero-description">
+        One platform for learning, innovation, AI tools, and digital solutions.
+      </p>
+
+      <div class="hero-cards">
+        <div class="quick-card" data-section="education">
+          <i data-lucide="graduation-cap"></i>
+          <span>Education</span>
+        </div>
+        <div class="quick-card" data-section="ai-assistant">
+          <i data-lucide="bot"></i>
+          <span>AI Assistant</span>
+        </div>
+        <div class="quick-card" data-section="projects">
+          <i data-lucide="code"></i>
+          <span>Projects</span>
+        </div>
+        <div class="quick-card" data-section="github">
+          <i data-lucide="github"></i>
+          <span>GitHub</span>
+        </div>
+        <div class="quick-card" data-section="departments">
+          <i data-lucide="building"></i>
+          <span>Departments</span>
+        </div>
+        <div class="quick-card" data-section="future-app">
+          <i data-lucide="smartphone"></i>
+          <span>Future App</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
