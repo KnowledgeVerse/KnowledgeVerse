@@ -7,3 +7,67 @@ git commit -m "Added new features and updated readme"
 git push origin main
 
 
+//1st time create
+
+🧩 STEP 1: VS Code me Apna Project Folder Open karein
+
+VS Code → File → Open Folder
+
+Apna project folder select karein
+
+🧩 STEP 2: VS Code Terminal Open karein
+
+Shortcut:
+
+Ctrl + `
+
+🧩 STEP 3: Git Initialize karein (Project ke andar)
+git init
+
+🧩 STEP 4: (Optional but Recommended) README banayein
+echo "# KnowledgeVerse" > README.md
+
+🧩 STEP 5: Saari Files Git me Add karein
+git add .
+
+
+Check karne ke liye:
+
+git status
+
+🧩 STEP 6: First Commit karein
+git commit -m "Initial commit - KnowledgeVerse project"
+
+🧩 STEP 7: Branch ko main set karein
+git branch -M main
+
+🧩 STEP 8: GitHub Repository Connect karein
+
+⚠️ Ye command aapke link ke exact hisaab se hai
+
+git remote add origin https://github.com/KnowledgeVerse/KnowledgeVerse.git
+
+
+Check karne ke liye:
+
+git remote -v
+
+🧩 STEP 9: Project GitHub par Push karein 🚀
+git push -u origin main
+
+🔐 Login ke time:
+
+Username → KnowledgeVerse
+
+Password → ❌ GitHub password nahi
+
+Paste GitHub Token (Personal Access Token)
+
+✅ DONE 🎉
+
+Ab:
+
+GitHub page refresh karein
+
+Aapko saari files dikhengi
+

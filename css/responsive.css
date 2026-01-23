@@ -13,6 +13,11 @@
   .section-title {
     font-size: 3.5rem;
   }
+
+  .hero-logo-icon {
+    width: 250px;
+    height: 250px;
+  }
 }
 
 /* Desktop (1024px - 1439px) */
@@ -67,6 +72,11 @@
 
   .quick-card {
     padding: var(--spacing-sm);
+  }
+
+  .hero-logo-icon {
+    width: 180px;
+    height: 180px;
   }
 
   /* Sections */
@@ -171,7 +181,7 @@
 
   /* Hero */
   .animated-logo {
-    width: 150px;
+    width: 120px;
     height: 150px;
   }
 
@@ -179,6 +189,11 @@
     grid-template-columns: 1fr;
     max-width: 300px;
     margin: 0 auto;
+  }
+
+  .hero-logo-icon {
+    width: 140px;
+    height: 140px;
   }
 
   /* Education */
@@ -199,6 +214,17 @@
     width: auto;
     height: 60vh;
     max-height: 500px;
+    transform: translateY(120%);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease-in-out;
+    z-index: 1000;
+  }
+
+  .chat-container.active {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: all;
   }
 
   .capabilities-grid {

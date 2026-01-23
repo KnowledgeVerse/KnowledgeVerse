@@ -24,6 +24,7 @@ class KVAssistant {
     this.setupEventListeners();
     this.loadChatHistory();
     this.setupVoiceRecognition();
+    this.setupDraggable();
   }
 
   setupEventListeners() {
@@ -31,9 +32,13 @@ class KVAssistant {
     const chatInput = document.getElementById("chat-input");
     const sendBtn = document.getElementById("send-btn");
     const voiceBtn = document.getElementById("voice-btn");
+    const closeBtn = document.getElementById("chat-close");
 
     // Float button click
     floatBtn?.addEventListener("click", () => this.toggleChat());
+
+    // Close button click
+    closeBtn?.addEventListener("click", () => this.toggleChat());
 
     // Send message
     sendBtn?.addEventListener("click", () => this.sendMessage());
@@ -228,7 +233,7 @@ class KVAssistant {
     this.addMessage("Opening GitHub profile...", "ai");
     this.hideTypingIndicator();
     await this.delay(500);
-    window.open("https://github.com/yourusername", "_blank");
+    window.open("https://github.com/KnowledgeVerse", "_blank");
   }
 
   async helpStudy(subject = "general") {
@@ -322,6 +327,54 @@ class KVAssistant {
       this.recognition.start();
       voiceBtn.classList.add("listening");
     }
+  }
+
+  // Draggable Chat Window
+  setupDraggable() {
+    const chatContainer = document.querySelector(".chat-container");
+    const chatHeader = document.querySelector(".chat-header");
+
+    if (!chatContainer || !chatHeader) return;
+
+    let isDragging = false;
+    let offsetX, offsetY;
+
+    chatHeader.addEventListener("mousedown", (e) => {
+      // Only allow dragging on desktop/larger screens
+      if (window.innerWidth <= 768) return;
+
+      // Prevent dragging when clicking close button
+      if (e.target.closest(".chat-close")) return;
+
+      isDragging = true;
+
+      // Switch to fixed positioning if not already
+      const style = window.getComputedStyle(chatContainer);
+      if (style.position !== "fixed") {
+        const rect = chatContainer.getBoundingClientRect();
+        chatContainer.style.position = "fixed";
+        chatContainer.style.left = `${rect.left}px`;
+        chatContainer.style.top = `${rect.top}px`;
+        chatContainer.style.width = `${rect.width}px`;
+        chatContainer.style.margin = "0";
+        chatContainer.style.zIndex = "1000";
+      }
+
+      const rect = chatContainer.getBoundingClientRect();
+      offsetX = e.clientX - rect.left;
+      offsetY = e.clientY - rect.top;
+    });
+
+    document.addEventListener("mousemove", (e) => {
+      if (!isDragging) return;
+      e.preventDefault();
+      chatContainer.style.left = `${e.clientX - offsetX}px`;
+      chatContainer.style.top = `${e.clientY - offsetY}px`;
+    });
+
+    document.addEventListener("mouseup", () => {
+      isDragging = false;
+    });
   }
 
   // Utility Methods

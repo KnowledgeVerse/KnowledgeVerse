@@ -21,6 +21,8 @@ class KnowledgeVerse {
     this.setupFilterSystem();
     this.setupTypingEffects();
     this.setupLoadingScreen();
+    this.setupLogoSlideshow();
+    this.setupShareButtons();
 
     // Initialize Lucide icons
     lucide.createIcons();
@@ -260,26 +262,72 @@ class KnowledgeVerse {
   setupThemeToggle() {
     // Auto-detect system preference
     const prefersDark = window.matchMedia("(prefers-color-scheme: dark)");
+    const toggleBtn = document.getElementById("theme-toggle");
+
+    // Set initial state based on system or saved preference
+    const savedTheme = localStorage.getItem("kv-theme");
+    if (savedTheme === "light") {
+      this.setLightTheme();
+    } else {
+      this.setDarkTheme();
+    }
+
+    // Toggle button click
+    toggleBtn?.addEventListener("click", () => {
+      const isDark =
+        document.documentElement.getAttribute("data-theme") === "dark";
+      if (isDark) {
+        this.setLightTheme();
+      } else {
+        this.setDarkTheme();
+      }
+    });
 
     // Listen for theme changes
     prefersDark.addEventListener("change", (e) => {
-      if (e.matches) {
-        this.setDarkTheme();
-      } else {
-        this.setLightTheme();
+      if (!localStorage.getItem("kv-theme")) {
+        if (e.matches) {
+          this.setDarkTheme();
+        } else {
+          this.setLightTheme();
+        }
       }
     });
   }
 
   setDarkTheme() {
+    document.documentElement.setAttribute("data-theme", "dark");
+    localStorage.setItem("kv-theme", "dark");
+
+    // Update variables
     document.documentElement.style.setProperty("--bg-primary", "#0a0a0a");
+    document.documentElement.style.setProperty("--bg-secondary", "#1a1a2e");
     document.documentElement.style.setProperty("--text-primary", "#ffffff");
     // Add more dark theme variables as needed
   }
 
   setLightTheme() {
+    document.documentElement.setAttribute("data-theme", "light");
+    localStorage.setItem("kv-theme", "light");
+
+    // Update variables for light mode
     document.documentElement.style.setProperty("--bg-primary", "#ffffff");
+    document.documentElement.style.setProperty("--bg-secondary", "#f5f5f7");
+    document.documentElement.style.setProperty("--bg-tertiary", "#e1e1e6");
+    document.documentElement.style.setProperty(
+      "--bg-card",
+      "rgba(255, 255, 255, 0.8)",
+    );
     document.documentElement.style.setProperty("--text-primary", "#000000");
+    document.documentElement.style.setProperty("--text-secondary", "#4a4a4a");
+    document.documentElement.style.setProperty(
+      "--glass-bg",
+      "rgba(0, 0, 0, 0.05)",
+    );
+    document.documentElement.style.setProperty(
+      "--glass-border",
+      "rgba(0, 0, 0, 0.1)",
+    );
     // Add more light theme variables as needed
   }
 
@@ -467,6 +515,58 @@ class KnowledgeVerse {
         const loadingScreen = document.getElementById("loading-screen");
         loadingScreen.classList.add("hidden");
       }, 2000);
+    });
+  }
+
+  /* ===== LOGO SLIDESHOW ===== */
+  setupLogoSlideshow() {
+    const slides = document.querySelectorAll(".slide-logo");
+    if (slides.length === 0) return;
+
+    let currentSlide = 0;
+
+    setInterval(() => {
+      // Remove active class from current
+      slides[currentSlide].classList.remove("active");
+
+      // Move to next
+      currentSlide = (currentSlide + 1) % slides.length;
+
+      // Add active class to next
+      slides[currentSlide].classList.add("active");
+    }, 3000); // Change every 3 seconds
+  }
+
+  /* ===== SHARE FUNCTIONALITY ===== */
+  setupShareButtons() {
+    document.querySelectorAll(".share-btn").forEach((btn) => {
+      btn.addEventListener("click", async (e) => {
+        const card = btn.closest(".project-card");
+        const title = card.querySelector("h3").textContent;
+        const text = card.querySelector("p").textContent;
+        const url =
+          card.querySelector(".live-demo")?.href || window.location.href;
+
+        if (navigator.share) {
+          try {
+            await navigator.share({
+              title: title,
+              text: text,
+              url: url,
+            });
+          } catch (err) {
+            console.log("Error sharing:", err);
+          }
+        } else {
+          // Fallback: Copy to clipboard
+          try {
+            await navigator.clipboard.writeText(`${title} - ${text}\n${url}`);
+            this.showNotification("Link copied to clipboard!", "success");
+          } catch (err) {
+            this.showNotification("Failed to copy link", "error");
+          }
+        }
+      });
     });
   }
 

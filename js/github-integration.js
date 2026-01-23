@@ -5,7 +5,7 @@
 
 class GitHubIntegration {
   constructor() {
-    this.username = "yourusername"; // Replace with your GitHub username
+    this.username = "KnowledgeVerse";
     this.baseURL = "https://api.github.com";
     this.repositories = [];
     this.init();

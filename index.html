@@ -103,6 +103,13 @@
           <a href="#departments" class="nav-link">Departments</a>
           <a href="#future-app" class="nav-link">Future App</a>
           <a href="#contact" class="nav-link">Contact</a>
+          <button
+            id="theme-toggle"
+            class="theme-toggle"
+            aria-label="Toggle Theme"
+          >
+            <i data-lucide="sun"></i>
+          </button>
         </div>
 
         <div class="nav-toggle" id="nav-toggle">
@@ -279,127 +286,21 @@
         <h2 class="section-title">Education & Study Hub</h2>
 
         <div class="education-dashboard">
-          <div class="dashboard-header">
-            <div class="filters">
-              <select id="subject-filter" class="filter-select">
-                <option value="all">All Subjects</option>
-                <option value="mathematics">Mathematics</option>
-                <option value="science">Science</option>
-                <option value="programming">Programming</option>
-                <option value="languages">Languages</option>
-              </select>
-
-              <select id="level-filter" class="filter-select">
-                <option value="all">All Levels</option>
-                <option value="beginner">Beginner</option>
-                <option value="intermediate">Intermediate</option>
-                <option value="advanced">Advanced</option>
-              </select>
-            </div>
-
-            <div class="search-box">
-              <i data-lucide="search"></i>
-              <input type="text" placeholder="Search study materials..." />
-            </div>
+          <div class="education-preview">
+            <iframe
+              src="https://knowledgeverse.github.io/Smart-Study/SmartStudyLibrary/"
+              title="Smart Study Preview"
+              class="preview-frame"
+            ></iframe>
           </div>
-
-          <div class="resources-grid">
-            <div
-              class="resource-card"
-              data-subject="mathematics"
-              data-level="intermediate"
+          <div style="text-align: center; margin-top: 20px">
+            <a
+              href="https://knowledgeverse.github.io/Smart-Study/SmartStudyLibrary/"
+              target="_blank"
+              class="btn btn-primary"
             >
-              <div class="card-icon">
-                <i data-lucide="calculator"></i>
-              </div>
-              <h3>Mathematics Notes</h3>
-              <p>
-                Comprehensive notes covering algebra, calculus, and statistics
-              </p>
-              <div class="card-meta">
-                <span class="level">Intermediate</span>
-                <span class="type">Notes</span>
-              </div>
-              <button class="access-btn">Access Material</button>
-            </div>
-
-            <div
-              class="resource-card"
-              data-subject="science"
-              data-level="beginner"
-            >
-              <div class="card-icon">
-                <i data-lucide="microscope"></i>
-              </div>
-              <h3>Science Tutorials</h3>
-              <p>Interactive tutorials for physics, chemistry, and biology</p>
-              <div class="card-meta">
-                <span class="level">Beginner</span>
-                <span class="type">Tutorials</span>
-              </div>
-              <button class="access-btn">Access Material</button>
-            </div>
-
-            <div
-              class="resource-card"
-              data-subject="programming"
-              data-level="advanced"
-            >
-              <div class="card-icon">
-                <i data-lucide="code"></i>
-              </div>
-              <h3>Programming Videos</h3>
-              <p>Advanced programming concepts and best practices</p>
-              <div class="card-meta">
-                <span class="level">Advanced</span>
-                <span class="type">Videos</span>
-              </div>
-              <button class="access-btn">Access Material</button>
-            </div>
-
-            <div
-              class="resource-card"
-              data-subject="languages"
-              data-level="intermediate"
-            >
-              <div class="card-icon">
-                <i data-lucide="book-open"></i>
-              </div>
-              <h3>Language Study</h3>
-              <p>Comprehensive language learning materials and exercises</p>
-              <div class="card-meta">
-                <span class="level">Intermediate</span>
-                <span class="type">Study</span>
-              </div>
-              <button class="access-btn">Access Material</button>
-            </div>
-          </div>
-
-          <div class="exam-prep-section">
-            <h3>Competitive Exam Preparation</h3>
-            <div class="exam-cards">
-              <div class="exam-card">
-                <h4>Engineering Entrance</h4>
-                <p>Comprehensive preparation materials</p>
-                <div class="progress-bar">
-                  <div class="progress" style="width: 75%"></div>
-                </div>
-              </div>
-              <div class="exam-card">
-                <h4>Medical Entrance</h4>
-                <p>Specialized study resources</p>
-                <div class="progress-bar">
-                  <div class="progress" style="width: 60%"></div>
-                </div>
-              </div>
-              <div class="exam-card">
-                <h4>Civil Services</h4>
-                <p>Complete preparation suite</p>
-                <div class="progress-bar">
-                  <div class="progress" style="width: 45%"></div>
-                </div>
-              </div>
-            </div>
+              Open Full Site <i data-lucide="external-link"></i>
+            </a>
           </div>
         </div>
       </div>
@@ -413,6 +314,15 @@
 
         <div class="ai-interface">
           <div class="chat-container">
+            <div class="chat-header">
+              <div class="chat-title">
+                <i data-lucide="bot"></i>
+                <span>KV Assistant</span>
+              </div>
+              <button class="chat-close" id="chat-close">
+                <i data-lucide="x"></i>
+              </button>
+            </div>
             <div class="chat-messages" id="chat-messages">
               <div class="message ai-message">
                 <div class="message-avatar">
@@ -512,56 +422,183 @@
         <div class="projects-grid">
           <div class="project-card" data-category="government">
             <div class="project-image">
-              <div class="project-preview">
-                <i data-lucide="building"></i>
-              </div>
+              <iframe
+                src="https://fmopatna-wq.github.io/Bihar-Monsoon-Report/"
+                title="Bihar Monsoon Dashboard"
+                class="project-iframe"
+              ></iframe>
             </div>
             <div class="project-content">
-              <h3>Department Portal</h3>
-              <p>
-                Official government department website with citizen services
-              </p>
+              <h3>Bihar Monsoon Dashboard</h3>
+              <p>"बिहार मानसून डैशबोर्ड"</p>
               <div class="project-tech">
-                <span class="tech-tag">React</span>
-                <span class="tech-tag">Node.js</span>
-                <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">Data Analysis</span>
+                <span class="tech-tag">Visualization</span>
+                <span class="tech-tag">Government</span>
               </div>
               <div class="project-links">
-                <a href="#" class="project-link live-demo">
+                <a
+                  href="https://fmopatna-wq.github.io/Bihar-Monsoon-Report/"
+                  target="_blank"
+                  class="project-link live-demo"
+                >
                   <i data-lucide="external-link"></i>
                   Live Demo
                 </a>
-                <a href="#" class="project-link github">
+                <a
+                  href="https://github.com/fmopatna-wq/bihar-rainfall-analysis"
+                  target="_blank"
+                  class="project-link github"
+                >
                   <i data-lucide="github"></i>
                   Code
                 </a>
+                <button
+                  class="project-link share-btn"
+                  aria-label="Share Project"
+                >
+                  <i data-lucide="share-2"></i>
+                  Share
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="government">
+            <div class="project-image">
+              <iframe
+                src="https://knowledgeverse.github.io/SWFC/"
+                title="Bihar Weather Forecast System"
+                class="project-iframe"
+              ></iframe>
+            </div>
+            <div class="project-content">
+              <h3>Bihar Weather Forecast System</h3>
+              <p>बिहार मौसम पूर्वानुमान प्रणाली</p>
+              <div class="project-tech">
+                <span class="tech-tag">Weather API</span>
+                <span class="tech-tag">Forecasting</span>
+                <span class="tech-tag">Government</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://knowledgeverse.github.io/SWFC/"
+                  target="_blank"
+                  class="project-link live-demo"
+                >
+                  <i data-lucide="external-link"></i>
+                  Live Demo
+                </a>
+                <a
+                  href="https://github.com/KnowledgeVerse/SWFC"
+                  target="_blank"
+                  class="project-link github"
+                >
+                  <i data-lucide="github"></i>
+                  Code
+                </a>
+                <button
+                  class="project-link share-btn"
+                  aria-label="Share Project"
+                >
+                  <i data-lucide="share-2"></i>
+                  Share
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="government">
+            <div class="project-image">
+              <iframe
+                src="https://fmopatna-wq.github.io/Bihar-Weather-Forecast/"
+                title="Bihar Weather Forecast System, for Testing"
+                class="project-iframe"
+              ></iframe>
+            </div>
+            <div class="project-content">
+              <h3>Bihar Weather Forecast System, for Testing</h3>
+              <p>बिहार मौसम पूर्वानुमान प्रणाली</p>
+              <div class="project-tech">
+                <span class="tech-tag">Weather API</span>
+                <span class="tech-tag">Testing</span>
+                <span class="tech-tag">Government</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://fmopatna-wq.github.io/Bihar-Weather-Forecast/"
+                  target="_blank"
+                  class="project-link live-demo"
+                >
+                  <i data-lucide="external-link"></i>
+                  Live Demo
+                </a>
+                <a
+                  href="https://github.com/fmopatna-wq/Bihar-Weather-Forecast"
+                  target="_blank"
+                  class="project-link github"
+                >
+                  <i data-lucide="github"></i>
+                  Code
+                </a>
+                <button
+                  class="project-link share-btn"
+                  aria-label="Share Project"
+                >
+                  <i data-lucide="share-2"></i>
+                  Share
+                </button>
               </div>
             </div>
           </div>
 
           <div class="project-card" data-category="education">
-            <div class="project-image">
-              <div class="project-preview">
-                <i data-lucide="graduation-cap"></i>
+            <div class="project-image smart-study-image">
+              <div class="logo-slideshow">
+                <img
+                  src="assets/logo/KV Logo Edu.jpg"
+                  alt="Smart Study"
+                  class="slide-logo active"
+                />
+                <img
+                  src="assets/logo/KV Logo Edu final.jpg"
+                  alt="Smart Study"
+                  class="slide-logo"
+                />
               </div>
             </div>
             <div class="project-content">
-              <h3>Study Portal</h3>
-              <p>Comprehensive learning management system for students</p>
+              <h3>Smart Study</h3>
+              <p>Comprehensive digital library and study resource hub</p>
               <div class="project-tech">
-                <span class="tech-tag">Vue.js</span>
-                <span class="tech-tag">Django</span>
-                <span class="tech-tag">Redis</span>
+                <span class="tech-tag">Education</span>
+                <span class="tech-tag">Library</span>
+                <span class="tech-tag">Resources</span>
               </div>
               <div class="project-links">
-                <a href="#" class="project-link live-demo">
+                <a
+                  href="https://knowledgeverse.github.io/Smart-Study/SmartStudyLibrary/"
+                  target="_blank"
+                  class="project-link live-demo"
+                >
                   <i data-lucide="external-link"></i>
                   Live Demo
                 </a>
-                <a href="#" class="project-link github">
+                <a
+                  href="https://github.com/KnowledgeVerse/Smart-Study"
+                  target="_blank"
+                  class="project-link github"
+                >
                   <i data-lucide="github"></i>
                   Code
                 </a>
+                <button
+                  class="project-link share-btn"
+                  aria-label="Share Project"
+                >
+                  <i data-lucide="share-2"></i>
+                  Share
+                </button>
               </div>
             </div>
           </div>
@@ -569,53 +606,43 @@
           <div class="project-card" data-category="personal">
             <div class="project-image">
               <div class="project-preview">
-                <i data-lucide="tool"></i>
+                <i data-lucide="globe"></i>
               </div>
             </div>
             <div class="project-content">
-              <h3>AI Tool Suite</h3>
-              <p>Collection of AI-powered productivity tools</p>
+              <h3>Knowledge Verse</h3>
+              <p>
+                Unified platform for learning, innovation, and digital solutions
+              </p>
               <div class="project-tech">
-                <span class="tech-tag">Python</span>
-                <span class="tech-tag">TensorFlow</span>
-                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">Portfolio</span>
+                <span class="tech-tag">AI Integration</span>
+                <span class="tech-tag">Web Design</span>
               </div>
               <div class="project-links">
-                <a href="#" class="project-link live-demo">
+                <a
+                  href="https://knowledgeverse.github.io/KnowledgeVerse/"
+                  target="_blank"
+                  class="project-link live-demo"
+                >
                   <i data-lucide="external-link"></i>
                   Live Demo
                 </a>
-                <a href="#" class="project-link github">
+                <a
+                  href="https://github.com/KnowledgeVerse/KnowledgeVerse"
+                  target="_blank"
+                  class="project-link github"
+                >
                   <i data-lucide="github"></i>
                   Code
                 </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-card" data-category="government">
-            <div class="project-image">
-              <div class="project-preview">
-                <i data-lucide="file-text"></i>
-              </div>
-            </div>
-            <div class="project-content">
-              <h3>E-Governance Dashboard</h3>
-              <p>Digital governance platform for citizen engagement</p>
-              <div class="project-tech">
-                <span class="tech-tag">Angular</span>
-                <span class="tech-tag">Spring Boot</span>
-                <span class="tech-tag">MongoDB</span>
-              </div>
-              <div class="project-links">
-                <a href="#" class="project-link live-demo">
-                  <i data-lucide="external-link"></i>
-                  Live Demo
-                </a>
-                <a href="#" class="project-link github">
-                  <i data-lucide="github"></i>
-                  Code
-                </a>
+                <button
+                  class="project-link share-btn"
+                  aria-label="Share Project"
+                >
+                  <i data-lucide="share-2"></i>
+                  Share
+                </button>
               </div>
             </div>
           </div>
@@ -649,7 +676,7 @@
             </div>
 
             <a
-              href="https://github.com/yourusername"
+              href="https://github.com/KnowledgeVerse"
               target="_blank"
               class="github-cta"
             >
@@ -909,14 +936,15 @@
               <i data-lucide="mail"></i>
               <div>
                 <h4>Email</h4>
-                <p>hello@knowledgeverse.com</p>
+                <p>lalkamal999@gmail.com</p>
+                <p>lalkamal@imd.gov.in</p>
               </div>
             </div>
             <div class="info-item">
               <i data-lucide="phone"></i>
               <div>
                 <h4>Phone</h4>
-                <p>+91 98765 43210</p>
+                <p>+91 9852917265</p>
               </div>
             </div>
             <div class="info-item">
@@ -928,16 +956,32 @@
             </div>
 
             <div class="social-links">
-              <a href="#" class="social-link">
+              <a
+                href="https://twitter.com/lalkaml007"
+                target="_blank"
+                class="social-link"
+              >
                 <i data-lucide="twitter"></i>
               </a>
-              <a href="#" class="social-link">
-                <i data-lucide="linkedin"></i>
+              <a
+                href="https://www.facebook.com/lalkamal"
+                target="_blank"
+                class="social-link"
+              >
+                <i data-lucide="facebook"></i>
               </a>
-              <a href="#" class="social-link">
+              <a
+                href="https://github.com/KnowledgeVerse"
+                target="_blank"
+                class="social-link"
+              >
                 <i data-lucide="github"></i>
               </a>
-              <a href="#" class="social-link">
+              <a
+                href="https://www.instagram.com/lalkamal"
+                target="_blank"
+                class="social-link"
+              >
                 <i data-lucide="instagram"></i>
               </a>
             </div>
